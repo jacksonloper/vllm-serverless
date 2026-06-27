@@ -66,7 +66,7 @@ curl https://<your-modal-url>/v1/chat/completions \
   -H "Authorization: Bearer $VLLM_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "qwen3.6-27b",
+    "model": "qwen3-30b-a3b",
     "messages": [{"role": "user", "content": "Hello"}]
   }'
 ```
@@ -81,7 +81,7 @@ client = OpenAI(
     api_key="<VLLM_API_KEY>",
 )
 resp = client.chat.completions.create(
-    model="qwen3.6-27b",
+    model="qwen3-30b-a3b",
     messages=[{"role": "user", "content": "Hello"}],
 )
 print(resp.choices[0].message.content)

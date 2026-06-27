@@ -1,7 +1,7 @@
 model:
-  name: Qwen/Qwen3.6-27B-FP8
-  serve_name: qwen3.6-27b
-  revision: null
+  name: Qwen/Qwen3-30B-A3B-Instruct-2507-FP8
+  serve_name: qwen3-30b-a3b
+  revision: b1d5266ce8b61c86602bd1f2f61520a37288cda7 # pin to an audited commit; freezes code AND weights
   max_model_len: null
   multi_modal: true
   gpu_memory_utilization: 0.85

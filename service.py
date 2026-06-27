@@ -169,6 +169,11 @@ class VLLMServer:
             "32",  # limits CUDA graph capture batch size, reduces peak memory during capture
         ]
 
+        if MODEL_REVISION:
+            # Pin the exact HF commit so weights and any model code are frozen
+            # to an audited revision (defends against post-publish tensor/code swaps).
+            cmd += ["--revision", str(MODEL_REVISION)]
+
         if MAX_MODEL_LEN:
             cmd += ["--max-model-len", str(MAX_MODEL_LEN)]
 
